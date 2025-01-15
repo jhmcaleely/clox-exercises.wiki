@@ -7,3 +7,10 @@ Secondly, it offers two CPU cores, which can both execute instructions at the sa
 The chip contains a boot sequence, but otherwise offers software the 'bare metal' of the chip. I'm building on the Pico C SDK, which offers a rich C runtime, and extensions to interact with the many peripherals on the chip.
 
 Notably not included is an OS, so there is no scheduler or thread concept.
+
+I'd like to use a language that supports this concurrency, so that it is easier to reason about it. I'm inspired by:
+
+ - Co-routines, for example those in Lua
+ - Go, and it's model of Goroutines & Channels
+
+I believe I need to extend both. Both lack an explicit model for interrupt service routines (although, perhaps they *could* be goroutines?). Lua only supports co-operative concurrency, so would not use both cores by default.
