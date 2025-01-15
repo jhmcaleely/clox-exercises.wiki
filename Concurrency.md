@@ -15,4 +15,4 @@ I'd like to use a language that supports this concurrency, so that it is easier 
 
 I believe I need to extend both. Both lack an explicit model for interrupt service routines (although, perhaps they *could* be goroutines?). Lua only supports co-operative concurrency, so would not use both cores by default.
 
-My objective is to write software that makes use of interrupts to trigger activity, but is otherwise idle. Along the way, I'd like to be able to model co-operatively scheduled concurrent tasks within the language, and make use of both cores for compute when needed. It may be useful to divide the problem domain across cores, with some minimal communication between them.
+My objective is to write software that makes use of interrupts to trigger activity, but is otherwise in a low power state. Along the way, I'd like to be able to model co-operatively scheduled concurrent tasks within the language, and make use of both cores for compute when needed. It may be useful to divide the problem domain across cores, with some minimal communication between them.
