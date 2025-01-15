@@ -5,6 +5,6 @@ The language started as lox from [Crafting Interpreters](https://craftinginterpr
 I've extended it to:
 
  - run on the Raspberry Pi Pico family
- - Add some [[Concurrency|concurrency ideas]].
+ - Add some [[concurrency ideas|Concurrency]].
 
 The port of 'vanilla' clox to the pico can be seen in the [clox-pico](/jhmcaleely/clox-pico) repository.
