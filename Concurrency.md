@@ -21,7 +21,7 @@ My initial implementation provides a function 'make_routine' that can create a s
 
 Once created, the routine can be passed to one of three functions to start it:
  * a native function that installs it as an ISR (timer currently)
- * resume(routine). This calls it directly as a co-routine, eventually returning when the routine completes
+ * resume(routine). This calls it directly as a co-routine, returning when the routine completes or calls yield
  * start(routine). This calls it on core1, completing immediately, and allowing the routine to run in parallel.
 
 When the function has been called by resume, yield can be used to suspend the co-routine before a return. resume() can be used to restart immediately after the yield.
